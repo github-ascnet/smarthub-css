@@ -1,0 +1,412 @@
+{
+  "title": "Meeting Planung & Buchung",
+  "ui": {
+    "appTitle": "Meeting Planung & Buchung",
+    "documentTitle": "Meeting Planung & Buchung - Survey"
+  },
+  "version": "1.0.0",
+  "optionSets": {},
+  "riskMapping": {
+    "green": {
+      "label": "Grün - niedrig",
+      "description": "Niedrige Gesamtkomplexität in den Antworten.",
+      "severity": 1
+    },
+    "yellow": {
+      "label": "Gelb - mittel",
+      "description": "Mittlere Komplexität und Optimierungspotenzial.",
+      "severity": 2
+    },
+    "red": {
+      "label": "Rot - hoch",
+      "description": "Hohe Komplexität und deutlicher Handlungsbedarf.",
+      "severity": 3
+    },
+    "grey": {
+      "label": "Grau - unklar",
+      "description": "Unvollständige oder nicht eindeutige Datenlage.",
+      "severity": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "usage-volume",
+      "title": "Nutzung & Volumen",
+      "icon": "fa-calendar-check",
+      "description": "Wie oft und in welcher Grösse Meetings geplant werden.",
+      "questions": [
+        {
+          "id": "q01",
+          "section": "Nutzung & Volumen",
+          "question": "Wie oft planst du Meetings pro Woche?",
+          "label": "Wie oft planst du Meetings pro Woche?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "0-2", "label": "0-2" },
+            { "value": "3-5", "label": "3-5" },
+            { "value": "6-10", "label": "6-10" },
+            { "value": ">10", "label": ">10" }
+          ]
+        },
+        {
+          "id": "q02",
+          "section": "Nutzung & Volumen",
+          "question": "Wie oft buchst du zusätzlich einen Raum oder Ressourcen?",
+          "label": "Wie oft buchst du zusätzlich einen Raum oder Ressourcen?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "nie", "label": "Nie" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "regelmässig", "label": "Regelmässig" },
+            { "value": "immer", "label": "Immer" }
+          ]
+        },
+        {
+          "id": "q03",
+          "section": "Nutzung & Volumen",
+          "question": "Wie viele Teilnehmer haben deine Meetings im Durchschnitt?",
+          "label": "Wie viele Teilnehmer haben deine Meetings im Durchschnitt?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "1-2", "label": "1-2" },
+            { "value": "3-5", "label": "3-5" },
+            { "value": "6-10", "label": "6-10" },
+            { "value": ">10", "label": ">10" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complexity",
+      "title": "Komplexität",
+      "icon": "fa-shuffle",
+      "description": "Wie oft Abstimmungs- und Verfügbarkeitsprobleme auftreten.",
+      "questions": [
+        {
+          "id": "q04",
+          "section": "Komplexität",
+          "question": "Wie oft musst du einen Termin mehrmals verschieben, bis er passt?",
+          "label": "Wie oft musst du einen Termin mehrmals verschieben, bis er passt?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "nie", "label": "Nie" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "gelegentlich", "label": "Gelegentlich" },
+            { "value": "häufig", "label": "Häufig" }
+          ]
+        },
+        {
+          "id": "q05",
+          "section": "Komplexität",
+          "question": "Wie oft gibt es Konflikte mit Teilnehmern (nicht verfügbar)?",
+          "label": "Wie oft gibt es Konflikte mit Teilnehmern (nicht verfügbar)?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "nie", "label": "Nie" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "gelegentlich", "label": "Gelegentlich" },
+            { "value": "häufig", "label": "Häufig" }
+          ]
+        },
+        {
+          "id": "q06",
+          "section": "Komplexität",
+          "question": "Wie oft ist ein Raum nicht verfügbar oder ungeeignet?",
+          "label": "Wie oft ist ein Raum nicht verfügbar oder ungeeignet?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "nie", "label": "Nie" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "gelegentlich", "label": "Gelegentlich" },
+            { "value": "häufig", "label": "Häufig" }
+          ]
+        },
+        {
+          "id": "q07",
+          "section": "Komplexität",
+          "question": "Wie oft musst du Teilnehmer manuell abstimmen (Mail / Teams)?",
+          "label": "Wie oft musst du Teilnehmer manuell abstimmen (Mail / Teams)?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "nie", "label": "Nie" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "gelegentlich", "label": "Gelegentlich" },
+            { "value": "häufig", "label": "Häufig" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time-effort",
+      "title": "Zeitaufwand",
+      "icon": "fa-clock",
+      "description": "Wie viel Zeit die Planung in einfachen und komplexen Fällen kostet.",
+      "questions": [
+        {
+          "id": "q08",
+          "section": "Zeitaufwand",
+          "question": "Wie viel Zeit benötigst du für eine einfache Terminplanung?",
+          "label": "Wie viel Zeit benötigst du für eine einfache Terminplanung?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "lt1", "label": "<1 Minute" },
+            { "value": "1-3", "label": "1-3 Minuten" },
+            { "value": "3-5", "label": "3-5 Minuten" },
+            { "value": "gt5", "label": ">5 Minuten" }
+          ]
+        },
+        {
+          "id": "q09",
+          "section": "Zeitaufwand",
+          "question": "Wie viel Zeit benötigst du für komplexe Terminplanung?",
+          "label": "Wie viel Zeit benötigst du für komplexe Terminplanung?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "lt3", "label": "<3 Minuten" },
+            { "value": "3-5", "label": "3-5 Minuten" },
+            { "value": "5-10", "label": "5-10 Minuten" },
+            { "value": "gt10", "label": ">10 Minuten" }
+          ]
+        },
+        {
+          "id": "q10",
+          "section": "Zeitaufwand",
+          "question": "Wie oft empfindest du die Terminplanung als mühsam?",
+          "label": "Wie oft empfindest du die Terminplanung als mühsam?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "nie", "label": "Nie" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "gelegentlich", "label": "Gelegentlich" },
+            { "value": "häufig", "label": "Häufig" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behavior",
+      "title": "Verhalten",
+      "icon": "fa-people-arrows-left-right",
+      "description": "Aktuelles Vorgehen und Hürden bei der Terminfindung.",
+      "questions": [
+        {
+          "id": "q11",
+          "section": "Verhalten",
+          "question": "Wie gehst du aktuell vor, wenn kein passender Termin gefunden wird?",
+          "label": "Wie gehst du aktuell vor, wenn kein passender Termin gefunden wird?",
+          "type": "checkbox-group",
+          "responseType": "multi",
+          "required": true,
+          "options": [
+            { "value": "manual_shift", "label": "Ich verschiebe manuell" },
+            {
+              "value": "ask_mail_teams",
+              "label": "Ich frage per Mail / Teams nach"
+            },
+            {
+              "value": "reduce_participants",
+              "label": "Ich reduziere Teilnehmer"
+            },
+            {
+              "value": "book_without_all",
+              "label": "Ich buche ohne alle Teilnehmer"
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "section": "Verhalten",
+          "question": "Nutzt du aktiv Scheduling-Tools wie FindTime?",
+          "label": "Nutzt du aktiv Scheduling-Tools wie FindTime?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "ja_regelmässig", "label": "Ja regelmässig" },
+            { "value": "gelegentlich", "label": "Gelegentlich" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "nie", "label": "Nie" }
+          ]
+        },
+        {
+          "id": "q13",
+          "section": "Verhalten",
+          "question": "Falls nein: Warum nicht?",
+          "label": "Falls nein: Warum nicht?",
+          "type": "checkbox-group",
+          "responseType": "multi",
+          "required": true,
+          "options": [
+            { "value": "too_complex", "label": "Zu kompliziert" },
+            { "value": "takes_too_long", "label": "Dauert zu lange" },
+            { "value": "no_value", "label": "Bringt keinen Mehrwert" },
+            { "value": "unknown_tool", "label": "Kenne ich nicht" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smart-scheduling",
+      "title": "Smart Scheduling Potenzial",
+      "icon": "fa-wand-magic-sparkles",
+      "description": "Wahrgenommener Nutzen automatischer Terminvorschläge.",
+      "questions": [
+        {
+          "id": "q14",
+          "section": "Smart Scheduling Potenzial",
+          "question": "Wie hilfreich wären automatische Terminvorschläge?",
+          "label": "Wie hilfreich wären automatische Terminvorschläge?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "kein_nutzen", "label": "Kein Nutzen" },
+            { "value": "gering", "label": "Gering" },
+            { "value": "mittel", "label": "Mittel" },
+            { "value": "hoch", "label": "Hoch" }
+          ]
+        },
+        {
+          "id": "q15",
+          "section": "Smart Scheduling Potenzial",
+          "question": "Wie hilfreich wäre es, nur Termine zu sehen, bei denen alle verfügbar sind?",
+          "label": "Wie hilfreich wäre es, nur Termine zu sehen, bei denen alle verfügbar sind?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "kein_nutzen", "label": "Kein Nutzen" },
+            { "value": "gering", "label": "Gering" },
+            { "value": "mittel", "label": "Mittel" },
+            { "value": "hoch", "label": "Hoch" }
+          ]
+        },
+        {
+          "id": "q16",
+          "section": "Smart Scheduling Potenzial",
+          "question": "Wie hilfreich wären automatische Alternativen (Zeit oder Raum)?",
+          "label": "Wie hilfreich wären automatische Alternativen (Zeit oder Raum)?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "kein_nutzen", "label": "Kein Nutzen" },
+            { "value": "gering", "label": "Gering" },
+            { "value": "mittel", "label": "Mittel" },
+            { "value": "hoch", "label": "Hoch" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complex-meetings",
+      "title": "Komplexe Meetings",
+      "icon": "fa-users-rectangle",
+      "description": "Anteil grösserer und technisch anspruchsvollerer Meetings.",
+      "questions": [
+        {
+          "id": "q17",
+          "section": "Komplexe Meetings",
+          "question": "Wie oft planst du Meetings mit mehr als 5 Teilnehmern?",
+          "label": "Wie oft planst du Meetings mit mehr als 5 Teilnehmern?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "nie", "label": "Nie" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "gelegentlich", "label": "Gelegentlich" },
+            { "value": "häufig", "label": "Häufig" }
+          ]
+        },
+        {
+          "id": "q18",
+          "section": "Komplexe Meetings",
+          "question": "Wie oft planst du Meetings mit Raum und Ausstattung (z. B. Hybrid)?",
+          "label": "Wie oft planst du Meetings mit Raum und Ausstattung (z. B. Hybrid)?",
+          "type": "radio-cards",
+          "responseType": "single",
+          "required": true,
+          "options": [
+            { "value": "nie", "label": "Nie" },
+            { "value": "selten", "label": "Selten" },
+            { "value": "gelegentlich", "label": "Gelegentlich" },
+            { "value": "häufig", "label": "Häufig" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prioritization",
+      "title": "Priorisierung",
+      "icon": "fa-list-check",
+      "description": "Welche Verbesserung den grössten Nutzen bringen würde.",
+      "questions": [
+        {
+          "id": "q19",
+          "section": "Priorisierung",
+          "question": "Was wäre für dich die grösste Verbesserung?",
+          "label": "Was wäre für dich die grösste Verbesserung?",
+          "type": "checkbox-group",
+          "responseType": "multi",
+          "required": true,
+          "options": [
+            {
+              "value": "faster_scheduling",
+              "label": "Schnellere Terminfindung"
+            },
+            { "value": "less_coordination", "label": "Weniger Abstimmung" },
+            {
+              "value": "better_room_availability",
+              "label": "Bessere Raumverfügbarkeit"
+            },
+            {
+              "value": "automatic_suggestions",
+              "label": "Automatische Vorschläge"
+            },
+            { "value": "easier_use", "label": "Einfachere Bedienung" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Abschluss",
+      "icon": "fa-flag-checkered",
+      "description": "Abschliessender Freitext zum grössten Problem.",
+      "questions": [
+        {
+          "id": "q20",
+          "section": "Abschluss",
+          "question": "Was ist aktuell dein grösstes Problem bei der Meetingplanung?",
+          "label": "Was ist aktuell dein grösstes Problem bei der Meetingplanung?",
+          "type": "text",
+          "responseType": "text",
+          "required": true,
+          "options": [],
+          "placeholder": "Bitte kurz beschreiben"
+        }
+      ]
+    }
+  ]
+}

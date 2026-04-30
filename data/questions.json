@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "section": "Nutzung & Volumen",
+    "question": "Wie oft planst du Meetings pro Woche?",
+    "type": "single",
+    "options": ["0-2", "3-5", "6-10", ">10"]
+  },
+  {
+    "id": 2,
+    "section": "Nutzung & Volumen",
+    "question": "Wie oft buchst du zusätzlich einen Raum oder Ressourcen?",
+    "type": "single",
+    "options": ["Nie", "Selten", "Regelmässig", "Immer"]
+  },
+  {
+    "id": 3,
+    "section": "Nutzung & Volumen",
+    "question": "Wie viele Teilnehmer haben deine Meetings im Durchschnitt?",
+    "type": "single",
+    "options": ["1-2", "3-5", "6-10", ">10"]
+  },
+  {
+    "id": 4,
+    "section": "Komplexität",
+    "question": "Wie oft musst du einen Termin mehrmals verschieben, bis er passt?",
+    "type": "single",
+    "options": ["Nie", "Selten", "Gelegentlich", "Häufig"]
+  },
+  {
+    "id": 5,
+    "section": "Komplexität",
+    "question": "Wie oft gibt es Konflikte mit Teilnehmern (nicht verfügbar)?",
+    "type": "single",
+    "options": ["Nie", "Selten", "Gelegentlich", "Häufig"]
+  },
+  {
+    "id": 6,
+    "section": "Komplexität",
+    "question": "Wie oft ist ein Raum nicht verfügbar oder ungeeignet?",
+    "type": "single",
+    "options": ["Nie", "Selten", "Gelegentlich", "Häufig"]
+  },
+  {
+    "id": 7,
+    "section": "Komplexität",
+    "question": "Wie oft musst du Teilnehmer manuell abstimmen (Mail / Teams)?",
+    "type": "single",
+    "options": ["Nie", "Selten", "Gelegentlich", "Häufig"]
+  },
+  {
+    "id": 8,
+    "section": "Zeitaufwand",
+    "question": "Wie viel Zeit benötigst du für eine einfache Terminplanung?",
+    "type": "single",
+    "options": ["<1 Minute", "1-3 Minuten", "3-5 Minuten", ">5 Minuten"]
+  },
+  {
+    "id": 9,
+    "section": "Zeitaufwand",
+    "question": "Wie viel Zeit benötigst du für komplexe Terminplanung?",
+    "type": "single",
+    "options": ["<3 Minuten", "3-5 Minuten", "5-10 Minuten", ">10 Minuten"]
+  },
+  {
+    "id": 10,
+    "section": "Zeitaufwand",
+    "question": "Wie oft empfindest du die Terminplanung als mühsam?",
+    "type": "single",
+    "options": ["Nie", "Selten", "Gelegentlich", "Häufig"]
+  },
+  {
+    "id": 11,
+    "section": "Verhalten",
+    "question": "Wie gehst du aktuell vor, wenn kein passender Termin gefunden wird?",
+    "type": "multi",
+    "options": [
+      "Ich verschiebe manuell",
+      "Ich frage per Mail / Teams nach",
+      "Ich reduziere Teilnehmer",
+      "Ich buche ohne alle Teilnehmer"
+    ]
+  },
+  {
+    "id": 12,
+    "section": "Verhalten",
+    "question": "Nutzt du aktiv Scheduling-Tools wie FindTime?",
+    "type": "single",
+    "options": ["Ja regelmässig", "Gelegentlich", "Selten", "Nie"]
+  },
+  {
+    "id": 13,
+    "section": "Verhalten",
+    "question": "Falls nein: Warum nicht?",
+    "type": "multi",
+    "options": [
+      "Zu kompliziert",
+      "Dauert zu lange",
+      "Bringt keinen Mehrwert",
+      "Kenne ich nicht"
+    ]
+  },
+  {
+    "id": 14,
+    "section": "Smart Scheduling Potenzial",
+    "question": "Wie hilfreich wären automatische Terminvorschläge?",
+    "type": "single",
+    "options": ["Kein Nutzen", "Gering", "Mittel", "Hoch"]
+  },
+  {
+    "id": 15,
+    "section": "Smart Scheduling Potenzial",
+    "question": "Wie hilfreich wäre es, nur Termine zu sehen, bei denen alle verfügbar sind?",
+    "type": "single",
+    "options": ["Kein Nutzen", "Gering", "Mittel", "Hoch"]
+  },
+  {
+    "id": 16,
+    "section": "Smart Scheduling Potenzial",
+    "question": "Wie hilfreich wären automatische Alternativen (Zeit oder Raum)?",
+    "type": "single",
+    "options": ["Kein Nutzen", "Gering", "Mittel", "Hoch"]
+  },
+  {
+    "id": 17,
+    "section": "Komplexe Meetings",
+    "question": "Wie oft planst du Meetings mit mehr als 5 Teilnehmern?",
+    "type": "single",
+    "options": ["Nie", "Selten", "Gelegentlich", "Häufig"]
+  },
+  {
+    "id": 18,
+    "section": "Komplexe Meetings",
+    "question": "Wie oft planst du Meetings mit Raum und Ausstattung (z. B. Hybrid)?",
+    "type": "single",
+    "options": ["Nie", "Selten", "Gelegentlich", "Häufig"]
+  },
+  {
+    "id": 19,
+    "section": "Priorisierung",
+    "question": "Was wäre für dich die grösste Verbesserung?",
+    "type": "multi",
+    "options": [
+      "Schnellere Terminfindung",
+      "Weniger Abstimmung",
+      "Bessere Raumverfügbarkeit",
+      "Automatische Vorschläge",
+      "Einfachere Bedienung"
+    ]
+  },
+  {
+    "id": 20,
+    "section": "Abschluss",
+    "question": "Was ist aktuell dein grösstes Problem bei der Meetingplanung?",
+    "type": "text"
+  }
+]
